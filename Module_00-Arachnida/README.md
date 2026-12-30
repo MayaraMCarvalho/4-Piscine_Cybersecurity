@@ -3,6 +3,7 @@
 Available in: [🇺🇸 English](README.en.md)
 
 ![Python Version](https://img.shields.io/badge/python-3.x-blue.svg)
+![Status](https://img.shields.io/badge/Status-Done-green)
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/ba23bfc6-8bd3-4f4a-a4d1-2a3fb3068984" alt="common_coren" width="200">
