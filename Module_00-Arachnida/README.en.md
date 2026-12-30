@@ -1,4 +1,6 @@
-# 🕸️ Arachnida - Module 00 - Cybersecurity Piscine (42 São Paulo)
+# 🕸️ Arachnida - Module 00 - Cybersecurity Piscine
+
+![42 São Paulo](https://img.shields.io/badge/42-São_Paulo-black)
 
 Available in: [🇧🇷 Português](README.md)
 
