@@ -3,6 +3,7 @@
 Available in: [🇧🇷 Português](README.md)
 
 ![Python Version](https://img.shields.io/badge/python-3.x-blue.svg)
+![Status](https://img.shields.io/badge/Status-Done-green)
 
 
 <div align="center">
