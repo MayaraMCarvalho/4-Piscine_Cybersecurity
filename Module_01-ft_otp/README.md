@@ -3,7 +3,10 @@
 
 Available in: [🇺🇸 English](README.en.md)
 
-![Language](https://img.shields.io/badge/language-Python-blue.svg) ![Security](https://img.shields.io/badge/security-TOTP-red.svg) ![GUI](https://img.shields.io/badge/interface-Tkinter-pink.svg)
+![Language](https://img.shields.io/badge/language-Python-blue.svg) 
+![Security](https://img.shields.io/badge/security-TOTP-red.svg) 
+![GUI](https://img.shields.io/badge/interface-Tkinter-pink.svg)
+![Status](https://img.shields.io/badge/Status-Done-green)
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/e24a8c31-61d2-4d1f-a4ec-0cd58fc84b60" alt="common_coren" width="200">
